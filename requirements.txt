@@ -1,0 +1,27 @@
+
+# WasteVision 3D - Python dependencies
+# Observed environment: Python 3.13.5 / Windows
+
+# Core numerical and image processing
+numpy==2.3.2
+Pillow==11.3.0
+opencv-python==5.0.0.93
+
+# Deep learning frameworks
+tensorflow==2.21.0
+torch==2.14.1
+torchvision==0.29.1
+
+# Object detection
+ultralytics==8.4.184
+
+# 3D environment
+ursina==8.3.0
+
+# QR generation
+qrcode==8.2
+
+# Training and evaluation
+matplotlib==3.10.5
+seaborn==0.13.2
+scikit-learn==1.9.1

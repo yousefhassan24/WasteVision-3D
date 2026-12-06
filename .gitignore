@@ -1,0 +1,51 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Dataset - kept locally
+/dataset_ready/
+
+# Executable files
+*.exe
+
+# Private user and student data
+/users_registry.json
+/user_faculties_map.json
+/student_rewards_leaderboard.csv
+/winning_faculty_top_students.csv
+
+# Data requiring further review
+/nmu_faculties_ranking.csv
+/recycling_analytics_report.csv
+/audit_report.json
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Temporary files and logs
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+cloudflared*
+*.bak
+dataset_ready/
+users_registry.json
+user_faculties_map.json
+*.csv

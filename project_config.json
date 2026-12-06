@@ -1,0 +1,71 @@
+{
+    "classes": [
+        "battery",
+        "cardboard",
+        "glass",
+        "metal",
+        "organic",
+        "paper",
+        "plastic",
+        "textile",
+        "trash"
+    ],
+    "class_to_bin": {
+        "plastic": "Plastic",
+        "metal": "Metal",
+        "paper": "Paper",
+        "cardboard": "Paper",
+        "glass": "General",
+        "textile": "General",
+        "organic": "General",
+        "trash": "General",
+        "battery": "General"
+    },
+    "dataset_splits": {
+        "battery": {
+            "train": 1360,
+            "val": 170,
+            "test": 171
+        },
+        "cardboard": {
+            "train": 2210,
+            "val": 276,
+            "test": 277
+        },
+        "glass": {
+            "train": 3344,
+            "val": 418,
+            "test": 418
+        },
+        "metal": {
+            "train": 1990,
+            "val": 248,
+            "test": 250
+        },
+        "organic": {
+            "train": 2024,
+            "val": 253,
+            "test": 254
+        },
+        "paper": {
+            "train": 2308,
+            "val": 288,
+            "test": 290
+        },
+        "plastic": {
+            "train": 2708,
+            "val": 338,
+            "test": 339
+        },
+        "textile": {
+            "train": 3600,
+            "val": 450,
+            "test": 450
+        },
+        "trash": {
+            "train": 1425,
+            "val": 178,
+            "test": 179
+        }
+    }
+}
